@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="general">பொது</string>
+    <string name="business">வணிகம்</string>
+    <string name="entertainment">பொழுதுபோக்கு</string>
+    <string name="health">ஆரோக்கியம்</string>
+    <string name="sports">விளையாட்டு</string>
+    <string name="science">அறிவியல்</string>
+    <string name="technology">தொழில்நுட்பம்</string>
+    <string name="categories">பிரிவுகள்</string>
+    <string name="unable_to_retrieve_data">தரவை மீட்டெடுக்க முடியவில்லை.</string>
+    <string name="read_story">கதையைப் படியுங்கள்</string>
+</resources>
